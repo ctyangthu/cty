@@ -89,6 +89,13 @@ section.alt{background:var(--surface);border-block:1px solid var(--line)}
 .cb{padding:18px 22px 20px;display:flex;flex-direction:column;flex:1}
 .card .f{margin:0;font-size:14px;color:var(--gold);font-weight:500}
 .card h3{font-size:20px;line-height:1.4;margin:4px 0 6px;text-wrap:balance}
+.wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:14px 0 30px}
+.w{display:flex;flex-direction:column;gap:6px;padding:16px 18px;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none}
+.w:hover{border-color:var(--gold-deco)} .w:hover b{text-decoration:underline}
+.w b{font-size:17px;line-height:1.4;color:var(--accent)} .w>span{font-size:15px;line-height:1.6}
+.w small{margin-top:auto;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:900px){.wk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wk{grid-template-columns:1fr}}
 .card p{margin:0 0 12px} .card .v{margin-top:auto;font-size:14px;color:var(--muted)}
 .hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;align-items:start;margin-top:24px}
 .show{margin:0;position:sticky;top:84px;background:var(--band);color:#fff;border-radius:10px;overflow:hidden}
@@ -185,7 +192,7 @@ footer{padding-block:28px 48px;border-top:1px solid var(--line);font-size:13px;c
   <a class="me" href="#top" data-en="Chao-Tung Yang">楊朝棟</a>
   <div class="links">
   <a class="l" href="#research" data-en="Research">研究</a><a class="l" href="#honors" data-en="Honors">榮譽</a><a class="l" href="#about" data-en="About">簡介</a><a class="l" href="#career" data-en="Career">學經歷</a>
-  <a class="l" href="#pubs" data-en="Publications">著作</a><a class="l" href="#grants" data-en="Grants">計畫</a><a class="l" href="#patents" data-en="Patents">專利</a>
+  <a class="l" href="#pubs" data-en="Publications">著作</a><a class="l" href="#grants" data-en="Grants">計畫</a><a class="l" href="#works" data-en="Projects">作品</a><a class="l" href="#patents" data-en="Patents">專利</a>
   <a class="l" href="#service" data-en="Service">服務</a><a class="l" href="#contact" data-en="Contact">聯絡</a>
   </div>
   <button class="lang" id="lang" type="button" lang="en">English</button>
@@ -425,7 +432,40 @@ footer{padding-block:28px 48px;border-top:1px solid var(--line);font-size:13px;c
   <button class="more" id="gmore" data-en="Show all grants">顯示全部計畫</button>
 </div></section>
 
-<section id="patents" class="alt"><div class="wrap">
+<section id="works" class="alt"><div class="wrap">
+  <h2 data-en="Systems and websites">系統與網站作品<small>Systems &amp; Websites</small></h2>
+  <p class="note" data-en="The transit trackers estimate train and flight positions from published timetables; they are unofficial demonstrations.">交通系統依公開時刻表推算列車與航班位置，為非官方展示。</p>
+<h3 data-en="Transit trackers">交通動態系統</h3>
+<div class="wk">
+<a class="w" href="https://ctyangthu.github.io/taiwan-live/" target="_blank" rel="noopener"><b data-en="Taiwan Transport Live">台灣交通動態系統</b><span data-en="Flights plus high-speed rail, TRA, five metro systems and light rail; pick a flight to find trains that reach the airport in time.">航班加上高鐵、臺鐵、五大捷運與輕軌；選一個航班，找出來得及到機場的車次。</span><small>ctyangthu.github.io/taiwan-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/rail-live/" target="_blank" rel="noopener"><b data-en="Taiwan Rail Live">台灣軌道動態系統</b><span data-en="High-speed rail, every TRA service, metros and light rail on one map, with station boards and transfers.">高鐵、臺鐵全車種與各捷運、輕軌在同一張地圖上，含車站看板與轉乘查詢。</span><small>ctyangthu.github.io/rail-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/metro-live/" target="_blank" rel="noopener"><b data-en="Taiwan Metro Live">台灣捷運動態系統</b><span data-en="Taipei, New Taipei, Taoyuan Airport, Taichung and Kaohsiung metros and light rail, plus high-speed rail and TRA.">台北、新北、桃園機場、臺中、高雄捷運與輕軌，加上高鐵與臺鐵。</span><small>ctyangthu.github.io/metro-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/thsr-live/" target="_blank" rel="noopener"><b data-en="THSR Live">台灣高鐵動態系統</b><span data-en="Every high-speed train between Nangang and Zuoying, placed from the official timetable with arrival and departure times.">依官方時刻表推算南港—左營每班列車的位置與到離站時間。</span><small>ctyangthu.github.io/thsr-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/tra-live/" target="_blank" rel="noopener"><b data-en="TRA Live">台鐵環島動態系統</b><span data-en="All TRA trains around the island, placed from the daily public timetable.">依臺鐵每日公開時刻表，推算全車種列車沿環島鐵路的位置。</span><small>ctyangthu.github.io/tra-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/air-live/" target="_blank" rel="noopener"><b data-en="Taiwan Air Live">台灣航空動態</b><span data-en="EVA Air, China Airlines and Starlux international flights on a world map, with boards for four Taiwan airports.">長榮、華航、星宇國際線航班位置，與桃園、松山、臺中、高雄機場看板。</span><small>ctyangthu.github.io/air-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/eva-live/" target="_blank" rel="noopener"><b data-en="EVA Air Live">長榮航班動態</b><span data-en="EVA Air flights placed from the winter schedule, with airport boards and timetables.">依長榮航空冬季班表推算各航班位置，含機場看板與時刻表。</span><small>ctyangthu.github.io/eva-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/ci-live/" target="_blank" rel="noopener"><b data-en="China Airlines Live">華航航班動態</b><span data-en="China Airlines flights placed from the winter schedule, with airport boards and timetables.">依中華航空冬季班表推算各航班位置，含機場看板與時刻表。</span><small>ctyangthu.github.io/ci-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/jx-live/" target="_blank" rel="noopener"><b data-en="Starlux Live">星宇航班動態</b><span data-en="Starlux flights placed from TDX and the airline&#x27;s timetable, with airport boards and timetables.">依 TDX 與星宇官網時刻表推算各航班位置，含機場看板與時刻表。</span><small>ctyangthu.github.io/jx-live</small></a>
+<a class="w" href="https://ctyangthu.github.io/taichung-bus-live/" target="_blank" rel="noopener"><b data-en="Taichung Bus Live">台中公車動態</b><span data-en="Live GPS positions, stop lookup and timetables for Taichung buses from the TDX open data service.">交通部 TDX 公車即時 GPS 位置、站牌查詢與時刻表。</span><small>ctyangthu.github.io/taichung-bus-live</small></a>
+</div>
+<h3 data-en="University and teaching">校務與教學</h3>
+<div class="wk">
+<a class="w" href="https://ctyangthu.github.io/hpclab-resources/" target="_blank" rel="noopener"><b data-en="HPC Lab Resources">HPC Lab 運算資源</b><span data-en="GPUs, servers and clusters of the HPC Lab in one view, refreshed about every six minutes.">實驗室 GPU、實體機與機房叢集的即時彙整，約每 6 分鐘更新。</span><small>ctyangthu.github.io/hpclab-resources</small></a>
+<a class="w" href="https://ctyangthu.github.io/hs-admission-111-115/" target="_blank" rel="noopener"><b data-en="Tunghai Admissions by High School, 2022–2026">東海大學 111–115 高中招生分析</b><span data-en="Admissions dashboard covering 441 feeder high schools and 14,910 entrants, for a K-12 Education Administration project.">國教署精進支持計畫：441 個來源高中、14,910 人次的招生分析儀表板。</span><small>ctyangthu.github.io/hs-admission-111-115</small></a>
+<a class="w" href="https://ctyangthu.github.io/tunghai-feeder-schools/" target="_blank" rel="noopener"><b data-en="Tunghai Feeder Schools">東海生源高中查詢</b><span data-en="Look up the high schools of Tunghai freshmen from 2022 to 2026, by region and department.">查詢 111–115 學年新生來自哪些高中，以及各地區、學系的變化。</span><small>ctyangthu.github.io/tunghai-feeder-schools</small></a>
+<a class="w" href="https://ctyangthu.github.io/semicon-courses/" target="_blank" rel="noopener"><b data-en="Tunghai Semiconductor Courses">東海半導體課程盤點</b><span data-en="Interactive inventory of 410 science and engineering course sections for semiconductor study, with a credit planner.">115 學年 410 個理工班次的半導體課程互動盤點與選課試算。</span><small>ctyangthu.github.io/semicon-courses</small></a>
+<a class="w" href="https://ctyangthu.github.io/co/" target="_blank" rel="noopener"><b data-en="Computer Organization AI Tutor">計算機組織 AI 助教</b><span data-en="An AI tutor that guides students with Socratic questions on CPU design, pipelining, caches and instruction sets.">以蘇格拉底式提問，引導學生思考 CPU 架構、管線化、快取與指令集。</span><small>ctyangthu.github.io/co</small></a>
+<a class="w" href="https://ctyangthu.github.io/ai-central-hub/" target="_blank" rel="noopener"><b data-en="AI Talent Consortium, Central Region Hub">AI 人才培育協作輔導團中區服務中心</b><span data-en="Tunghai&#x27;s hub for 16 universities in central Taiwan: school map, course inventory, cross-campus courses and indicators.">東海串聯中區 16 校：校際地圖、課程盤點、跨校修課與績效指標。</span><small>ctyangthu.github.io/ai-central-hub</small></a>
+</div>
+<h3 data-en="Interactive 3D">3D 互動模型</h3>
+<div class="wk">
+<a class="w" href="https://ctyangthu.github.io/tunghai-campus-3d/" target="_blank" rel="noopener"><b data-en="Tunghai 3D Campus">東海大學 3D 校園</b><span data-en="An interactive 3D map of both Tunghai campuses and 92 landmarks.">以互動 3D 地圖遊覽東海兩個教學區與 92 處地標。</span><small>ctyangthu.github.io/tunghai-campus-3d</small></a>
+<a class="w" href="https://ctyangthu.github.io/n700st-3d/" target="_blank" rel="noopener"><b data-en="N700ST 3D Train">N700ST 3D 列車</b><span data-en="An interactive model of the 12-car N700ST high-speed trainset, with an interior walkthrough.">台灣高鐵 N700ST 整列 12 節車廂互動模型與內裝巡覽。</span><small>ctyangthu.github.io/n700st-3d</small></a>
+<a class="w" href="https://ctyangthu.github.io/tca-3d/" target="_blank" rel="noopener"><b data-en="Taipei Computer Association in 3D">台北市電腦公會 3D 建物</b><span data-en="A 3D model of the association&#x27;s building and neighbourhood, with transport routes and day and night streets.">三傑大廈與中崙街區 3D 模型，含交通動線與日夜街景。</span><small>ctyangthu.github.io/tca-3d</small></a>
+</div>
+</div></section>
+
+<section id="patents"><div class="wrap">
   <h2 data-en="Patents">專利<small>Patents</small></h2>
   <div class="scroll"><table>
     <thead><tr><th data-en="Granted">公告／核定</th><th data-en="Title">專利名稱</th><th data-en="Owner">專利權人</th><th data-en="Number">證號</th></tr></thead>
@@ -451,7 +491,7 @@ footer{padding-block:28px 48px;border-top:1px solid var(--line);font-size:13px;c
   </ul>
 </div></section>
 
-<section id="service"><div class="wrap">
+<section id="service" class="alt"><div class="wrap">
   <h2 data-en="Teaching and service">教學與學術服務<small>Teaching &amp; Service</small></h2>
   <h3 data-en="Student advising">導師與社團指導</h3>
   <ul class="plain">
@@ -500,7 +540,7 @@ footer{padding-block:28px 48px;border-top:1px solid var(--line);font-size:13px;c
   </div>
 </div></section>
 
-<section id="contact" class="alt"><div class="wrap">
+<section id="contact"><div class="wrap">
   <h2 data-en="Contact">聯絡<small>Contact</small></h2>
   <ul class="tl">
     <li><time>Email</time><div class="addr"><a href="mailto:ctyang@thu.edu.tw">ctyang@thu.edu.tw</a></div></li>
